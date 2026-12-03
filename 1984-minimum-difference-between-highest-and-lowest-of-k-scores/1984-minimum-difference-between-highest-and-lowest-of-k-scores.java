@@ -5,8 +5,7 @@ class Solution {
         int right=k-1;
         int min=Integer.MAX_VALUE;
         while(right<nums.length){
-            int diff=nums[right]-nums[left];
-            min=Math.min(min,diff);
+            min=Math.min(min,nums[right]-nums[left]);
             left++;
             right++;
         }
